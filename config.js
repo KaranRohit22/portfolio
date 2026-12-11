@@ -132,7 +132,7 @@ skills while working toward becoming a professional software and AI engineer.`,
       learned:
         "End-to-end AI deployment, dataset curation, IoT integration, and building for real-world users rather than benchmark metrics.",
       github: "#",
-      visit: "", // ← add live URL when deployed
+      visit: "#", // ← replace with live URL when deployed
       demo: "",
     },
     {
@@ -166,7 +166,7 @@ skills while working toward becoming a professional software and AI engineer.`,
       learned:
         "Full-stack web development, database design, user authentication flows, and UI/UX for marketplace products.",
       github: "#",
-      visit: "", // ← add live URL when deployed
+      visit: "#", // ← replace with live URL when deployed
       demo: "",
     },
     {
@@ -235,7 +235,7 @@ skills while working toward becoming a professional software and AI engineer.`,
       learned:
         "AI agent design, voice processing, local task automation, and the complexity of building trustworthy intelligent systems.",
       github: "#",
-      visit: "", // ← add live URL when deployed
+      visit: "#", // ← replace with live URL when deployed
       demo: "",
     },
   ],
