@@ -108,7 +108,7 @@ skills while working toward becoming a professional software and AI engineer.`,
       tagline: "AI + IoT based smart agriculture system",
       description:
         "An AI + IoT based smart agriculture system designed to detect plant health and provide useful recommendations to users.",
-      image: "",   // ← replace with actual image path
+      image: "",
       tech: ["Python", "Computer Vision", "AI / ML", "IoT", "Sensors", "Weather API"],
       features: [
         "Plant health & disease detection",
@@ -131,7 +131,8 @@ skills while working toward becoming a professional software and AI engineer.`,
         "Balancing model accuracy with edge-device performance, and handling multilingual output for local farmers.",
       learned:
         "End-to-end AI deployment, dataset curation, IoT integration, and building for real-world users rather than benchmark metrics.",
-      github: "#",    // ← replace
+      github: "#",
+      visit: "", // ← add live URL when deployed
       demo: "",
     },
     {
@@ -165,33 +166,41 @@ skills while working toward becoming a professional software and AI engineer.`,
       learned:
         "Full-stack web development, database design, user authentication flows, and UI/UX for marketplace products.",
       github: "#",
+      visit: "", // ← add live URL when deployed
       demo: "",
     },
     {
-      id: "travel-advisor",
+      id: "ai-medi",
       featured: false,
-      badge: "Web App",
-      title: "Travel Advisor Website",
-      tagline: "Discover and explore travel destinations",
+      badge: "AI Web App",
+      title: "AI Medi — Medical AI Assistant",
+      tagline: "AI-powered medical information and symptom guidance",
       description:
-        "A web application designed to help users discover and explore travel destinations.",
+        "An AI-powered medical assistant web application that helps users understand symptoms, get general health information, and receive guidance on when to seek professional care.",
       image: "",
-      tech: ["HTML", "CSS", "JavaScript", "APIs"],
+      tech: ["Python", "AI / ML", "HTML", "CSS", "JavaScript", "APIs"],
       features: [
-        "Destination discovery",
-        "Interactive UI",
-        "API-driven content",
-        "Responsive design",
+        "Symptom analysis & guidance",
+        "AI-powered health information",
+        "Natural language interaction",
+        "Medication information lookup",
+        "When-to-see-a-doctor advice",
+        "Responsive web interface",
       ],
       overview:
-        "A travel discovery web app that helps users explore destinations through an interactive and visually engaging interface.",
-      problem: "Travellers need a simple, attractive way to find and compare destinations.",
+        "AI Medi is a web-based medical AI assistant that uses natural language processing to help users understand their symptoms and access general health information in an accessible, conversational way.",
+      problem:
+        "People often struggle to find clear, accessible medical information and don't always know when a symptom requires professional attention.",
       solution:
-        "A responsive front-end application powered by travel APIs to display destinations, highlights and useful information.",
-      contribution: "Designed and built the entire front-end, integrated external travel APIs.",
-      challenges: "Working with third-party API rate limits and making the UI fast and responsive.",
-      learned: "API integration, asynchronous JavaScript, and crafting polished UI experiences.",
+        "An AI-driven interface that interprets user-described symptoms, provides relevant health information, and clearly advises when professional medical care is needed.",
+      contribution:
+        "Designed and built the full application — AI integration, frontend interface, and the response logic for medical guidance.",
+      challenges:
+        "Ensuring the AI responses are responsible, clearly scoped to general information, and always redirect users to professionals for diagnosis.",
+      learned:
+        "Responsible AI design, natural language interfaces for sensitive domains, and the importance of clear disclaimers in health-related applications.",
       github: "#",
+      visit: "https://ai-medi.vercel.app", // ← replace with your actual live URL
       demo: "",
     },
     {
@@ -226,6 +235,7 @@ skills while working toward becoming a professional software and AI engineer.`,
       learned:
         "AI agent design, voice processing, local task automation, and the complexity of building trustworthy intelligent systems.",
       github: "#",
+      visit: "", // ← add live URL when deployed
       demo: "",
     },
   ],

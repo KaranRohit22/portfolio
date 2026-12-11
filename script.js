@@ -454,10 +454,11 @@ function initSkills() {
    PROJECTS SECTION
 ══════════════════════════════════════════════════════════ */
 const PROJECT_EMOJIS = {
-  'plant-health': '🌱',
-  'localwork':    '💼',
+  'plant-health':   '🌱',
+  'localwork':      '💼',
+  'ai-medi':        '🩺',
   'travel-advisor': '✈️',
-  'jek-ai':       '🤖',
+  'jek-ai':         '🤖',
 };
 
 function getBadgeClass(badge) {
@@ -553,6 +554,14 @@ function buildProjectCard(p) {
   const demoBtn = p.demo
     ? `<a href="${escAttr(p.demo)}" class="btn btn-secondary btn-sm" target="_blank" rel="noopener noreferrer" aria-label="Live demo for ${p.title}">Live Demo</a>`
     : '';
+  const visitBtn = p.visit
+    ? `<a href="${escAttr(p.visit)}" class="btn btn-visit btn-sm" target="_blank" rel="noopener noreferrer" aria-label="Visit ${p.title} live site">
+        <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+          <path d="M2 10L10 2M10 2H5M10 2v5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        Visit
+       </a>`
+    : '';
 
   card.innerHTML = `
     <div class="project-image">
@@ -577,6 +586,7 @@ function buildProjectCard(p) {
       <div class="project-tech" aria-label="Technologies">${techTags}</div>
       <div class="project-actions">
         ${githubBtn}
+        ${visitBtn}
         ${demoBtn}
         <button class="btn btn-primary btn-sm view-details-btn" data-project="${escAttr(p.id)}">
           View Details
@@ -639,6 +649,14 @@ function openModal(projectId) {
   const demoBtn = p.demo
     ? `<a href="${escAttr(p.demo)}" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Live Demo →</a>`
     : '';
+  const visitBtnModal = p.visit
+    ? `<a href="${escAttr(p.visit)}" class="btn btn-visit" target="_blank" rel="noopener noreferrer" aria-label="Visit ${p.title} live site">
+        <svg width="14" height="14" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+          <path d="M2 10L10 2M10 2H5M10 2v5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        Visit Live Site
+       </a>`
+    : '';
 
   content.innerHTML = `
     <div class="modal-header">
@@ -692,6 +710,7 @@ function openModal(projectId) {
 
     <div class="modal-actions">
       ${githubBtn}
+      ${visitBtnModal}
       ${demoBtn}
     </div>
   `;
